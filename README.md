@@ -12,7 +12,8 @@
 
 <!-- Social Badges -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-F9A8B8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jmichikoleo/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FDA4AF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jmichikoleo.github.io/#hero)
+[![Academic Portfolio](https://img.shields.io/badge/Portfolio-FDA4AF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jmichikoleo.github.io/#hero)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FDA4AF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://madebymochii.netlify.app/)
 
 </div>
 
