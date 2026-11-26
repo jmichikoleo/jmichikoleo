@@ -12,8 +12,8 @@
 
 <!-- Social Badges -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-F9A8B8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jmichikoleo/)
-[![Academic Portfolio](https://img.shields.io/badge/Portfolio-FDA4AF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jmichikoleo.github.io/#hero)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FDA4AF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://madebymochii.netlify.app/)
+[![Academic Portfolio](https://img.shields.io/badge/Academic_Portfolio-FDA4AF?style=for-the-badge&logo=googlescholar&logoColor=white)](https://jmichikoleo.github.io/#hero)
+[![Project Portfolio](https://img.shields.io/badge/Project_Portfolio-FDA4AF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://madebymochii.netlify.app/)
 
 </div>
 
